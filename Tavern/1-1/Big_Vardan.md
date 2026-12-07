@@ -7,18 +7,11 @@ image: /assets/images/og.png
 # Big Vardan
 
 <img src="Big_Vardan.png" class="img-left" alt="Big Vardan">
-He came to the Tavern as Vardan. The word "Big" was added by the Travelers, and he has never objected.
+Everything about him suggests a commander of something vast that no longer exists: the armor, the way he stands, the slow, audible breathing that reaches the Bar before he does. Conversations stop, and Travelers step aside. They are the ones who named him Big Vardan, and he has never objected.
 
-Everything about him suggests a commander of something vast that no longer exists: the armor, the way he stands, the slow, audible breathing that reaches the Tavern before he does. The room falls quiet before he is through the door. Then he walks up to Shen and asks whether she has an order for him.
-
-She always does. Written on a napkin, in her own hand: bring back a handful of bamboo leaves from Bamboo. Check whether the great tree at the Cloudy Castle still stands. Count the Triple Monuments in the deserts of Edem. He carries out each one with complete seriousness and reports back in proper form. The tree stood. There were three.
-
-I suspect Shen does this so that he never stops.
+When he returns from a journey, he does not go to the Bar first. He goes to the Hall of Fame and stands before ten portraits for a long time, without a word, the way one stands before a line of soldiers who are no longer there. What he tells them, no one has heard.
 
 His Path is a search for the one who gave the last order, and for the chance to carry it out.
-
->I hope the napkins last until then.
-{: .note }
 <div class="clear"></div>
 
 ---

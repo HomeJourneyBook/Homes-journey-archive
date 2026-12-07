@@ -7,16 +7,13 @@ image: /assets/images/og.png
 # Immortal Traveler
 
 <img src="Immortal_Traveler.png" class="img-left" alt="Immortal Traveler">
-The Tavern calls him Immortal. He asks that it not be said in front of him, though he has never told me why.
+Whatever happens to him closes without a trace. He goes where others do not stay, and comes back without a mark.
 
-The Acid region of Mireon, where the lakes dissolve the very ground, is among the most dangerous places there is. He has been there twice, on purpose. He returned without a mark on him. Whatever happens to him closes, as though the Path itself declined to keep a trace.
+In the Tavern he sits at the far end of the Bar, his back to the wall, facing the door. He orders his tea as hot as it can be made and drinks it before it cools. When someone sits down beside him to talk, he listens, nods, and leaves first. The Travelers call him Immortal; he does not like it.
 
-His Path is a search for the World that will leave one. A scar, however small.
+Once he said why he wants a scar. Journeys that leave nothing on him begin, after a while, to leave nothing in him: he can no longer tell one World from another. A scar would keep at least one.
 
-The only thing that has come close is Shen's tea. He asks for it as hot as it can be made, and holds the cup for a long time after. Once he told her it was almost a scar. She refilled the cup and did not answer.
-
->I hope the Path leaves him something small.
-{: .note }
+His Path is a search for a scar, however small.
 <div class="clear"></div>
 
 ---
