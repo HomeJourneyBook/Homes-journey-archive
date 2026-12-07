@@ -18,4 +18,4 @@ His Path is to learn what happened to the foxes.
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Lost_Vitrum" next_title="Lost Vitrum" %}
