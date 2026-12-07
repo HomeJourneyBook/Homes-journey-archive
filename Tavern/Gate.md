@@ -104,15 +104,15 @@ Those who approach a Dreegan sometimes hear quiet whispers — not words, but ec
 
 ---
 
-## Xuitqr (Nuthqir)
+## Xuiqtr
 
-<img src="Xuqtr.webp" class="img-left" alt="Xuqtr">
-Xuitqr appear as towering, imposing figures crowned with masses of twisting tentacles, resembling a living crown of roots or exposed nerves. At the center of their bodies lies a vast black void — an absolute rupture within reality itself.
+<img src="Xuqtr.webp" class="img-left" alt="Xuiqtr">
+Xuiqtr appear as towering, imposing figures crowned with masses of twisting tentacles, resembling a living crown of roots or exposed nerves. At the center of their bodies lies a vast black void — an absolute rupture within reality itself.
 
 >_“They do not speak.  They do not move. And yet — they see everything.”_
 {: .warning }
 
-Nuthqir are Gates of silent judgment and all-encompassing perception. They stand as ancient sentinels, combining overwhelming organic presence with something entirely incomprehensible. Those who stare into the black emptiness within their chest for too long begin to feel their own essence slowly unfolding before something infinitely attentive and detached.
+Xuiqtr are Gates of silent judgment and all-encompassing perception. They stand as ancient sentinels, combining overwhelming organic presence with something entirely incomprehensible. Those who stare into the black emptiness within their chest for too long begin to feel their own essence slowly unfolding before something infinitely attentive and detached.
 
 They appear in the most desolate places — among dead plains and forgotten ruins. They neither call nor repel. They simply watch. And only those whose soul can endure that gaze are capable of passing through the void.
 <div class="clear"></div>

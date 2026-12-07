@@ -9,7 +9,7 @@ image: /assets/images/og.png
 <img src="Immortal_Traveler.png" class="img-left" alt="Immortal Traveler">
 The Tavern calls him Immortal. He asks that it not be said in front of him, though he has never told me why.
 
-The Acid region of Mireon, where the lakes dissolve the very ground, sends most Travelers back changed. He has been there twice, on purpose. He returned with his cloak eaten through and without a mark on him. Whatever happens to him closes, as though the Path itself declined to keep a trace.
+The Acid region of Mireon, where the lakes dissolve the very ground, is among the most dangerous places there is. He has been there twice, on purpose. He returned without a mark on him. Whatever happens to him closes, as though the Path itself declined to keep a trace.
 
 His Path is a search for the World that will leave one. A scar, however small.
 
