@@ -20,4 +20,4 @@ What I can do for those who do walk is small. When a Traveler is in trouble in a
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Valley/Villagers/Teantist" next_title="The Teantist, Villager" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Big_Vardan" next_title="Big Vardan" %}
