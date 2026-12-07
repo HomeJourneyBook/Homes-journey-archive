@@ -27,4 +27,4 @@ A very rare reptile native to the area, encountering it is considered great luck
 
 ---
 
-{% include nav_cards.html back="/Artifacts/README" back_title="Important Findings" next="/Concepts/README" next_title="Concepts" %}
+{% include nav_cards.html back="/Artifacts/README" back_title="Important Findings" next="/Artifacts/From_Foxystan" next_title="From Foxystan" %}

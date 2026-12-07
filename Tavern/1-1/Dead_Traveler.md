@@ -16,4 +16,4 @@ He jokes about everything: Jeet, Schemes, his own mask. Once he said that he is 
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Thug_Asteanaut" next_title="Thug Asteanaut" %}

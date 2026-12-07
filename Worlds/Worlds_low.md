@@ -45,6 +45,16 @@ Travelers describe long silent paths, endless green corridors, and the constant 
 
 ---
 
+<h2 id="Foxystan">Foxystan</h2>
+
+Foxystan is a World of maple forests that stay red in every season. Above the forests, tiered towers stand on the cliffs, and waterfalls drop from the ledges into still pools. Here and there in the forest stand stone gates, with no walls around them and no road leading to them.
+
+All of this was built by a people of foxes, as the [Foxy Idol](/Artifacts/From_Foxystan) found there shows. Apart from the towers, the gates and that statue, nothing of them remains.
+
+![Foxystan](foxystan.png)
+
+---
+
 <h2 id="Net">Net</h2>
 
 
