@@ -13,13 +13,11 @@ According to translated records, all tea has long been cultivated by the Village
 
 In the daily life of the Villagers, tea is consumed almost constantly. It is drunk during work, rest, gatherings, and long conversations within the Tea Home. Different methods of preparation are used for different states of mind: some varieties help preserve clarity and concentration during labor, while others are intended for rest and calm after difficult periods of fog or long days spent in the Tea Fields.
 
-Particularly noteworthy is the attitude of the inhabitants toward the exchange of tea itself. Within the Valley, tea is often used not only as a beverage, but also as a form of value. Certain varieties possess far greater rarity and may function as a kind of currency during exchanges of goods, services, or special agreements between Villagers.
+Certain rare varieties are valued far above the rest and are kept for special occasions.
 
-Despite the Valley’s isolation, part of the tea continues to regularly leave its borders. This responsibility belongs to the Villagers involved in trade and exchange with the outside world. Using paths known only to them, they depart from the Valley for extended periods in order to trade tea for provisions, materials, tools, and other goods necessary for the survival of the settlement.
+Despite the Valley's isolation, part of every harvest regularly leaves its borders: it is sent to the Tavern for Shen, so that she may brew and distribute it among the Travelers. The cargo ships that carry it are Tealer's responsibility.
 
-It is also through these trade routes that the tea of the Valley gradually spread far beyond the region itself. Because of this, a portion of every harvest is obligatorily sent to the Tavern for Shen, so that she may brew and distribute it among the Travelers as well.
-
-For the Travelers, tea likewise remains an inseparable part of daily life, a medium of exchange, and most importantly, one of the best ways to attune oneself before the next journey.
+For the Travelers, tea likewise remains an inseparable part of daily life and, most importantly, one of the best ways to attune oneself before the next journey.
 
 ---
 

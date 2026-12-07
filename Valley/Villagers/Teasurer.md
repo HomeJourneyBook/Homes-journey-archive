@@ -7,9 +7,9 @@ image: /assets/images/og.png
 # The Teasurer
 
 <img src="teasurer.png" class="img-right" alt="Teasurer">
-Teasurer is one of the villagers responsible for managing stored goods, exchanged supplies, and material reserves within the Valley.
+Teasurer is one of the villagers responsible for managing stored goods, supplies, and material reserves within the Valley.
 
-Most records connected to trade, storage, and distribution eventually pass through her supervision.
+Most records connected to storage and distribution eventually pass through her supervision.
 
 Some villagers believe that Teasurer remembers the movement of goods throughout the settlement with unusual precision, even without relying on written records.
 <div class="clear"></div>

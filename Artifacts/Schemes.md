@@ -1,6 +1,6 @@
 ---
 title: Collection of Schemes
-parent: Artifacts
+parent: Important Findings
 nav_order: 0
 image: /assets/images/og.png
 ---
@@ -59,4 +59,4 @@ The Traveler survived. The World it leads to has not been revisited.
 
 ---
 
-{% include nav_cards.html back="/Artifacts/README" back_title="Artifacts" next="/Artifacts/From_Igneon" next_title="From Igneon" %}
+{% include nav_cards.html back="/Artifacts/README" back_title="Important Findings" next="/Artifacts/From_Igneon" next_title="From Igneon" %}

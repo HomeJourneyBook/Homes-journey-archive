@@ -50,4 +50,4 @@ image: /assets/images/og.png
 
 ---
 
-{% include nav_prev.html back="/Artifacts/README" back_title="Artifacts" %}
+{% include nav_prev.html back="/Artifacts/README" back_title="Important Findings" %}

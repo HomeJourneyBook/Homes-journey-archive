@@ -1,11 +1,11 @@
 ---
 title: from Arboris
-parent: Artifacts
+parent: Important Findings
 nav_order: 2
 image: /assets/images/og.png
 ---
 
-# Found artifacts from Arboris.
+# Findings from Arboris
 
 You can read more about this region [here](/Worlds/Dominia/Arboris).
 
@@ -51,4 +51,4 @@ In the heart of the Arboris Temple, a statue stands as a symbol of wisdom and jo
 
 ---
 
-{% include nav_cards.html back="/Artifacts/README" back_title="Artifacts" next="/Artifacts/From_Crystalis" next_title="From Crystalis" %}
+{% include nav_cards.html back="/Artifacts/README" back_title="Important Findings" next="/Artifacts/From_Crystalis" next_title="From Crystalis" %}

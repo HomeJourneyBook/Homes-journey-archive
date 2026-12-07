@@ -12,7 +12,7 @@ Arboris is a rich forested and green area known for its medicinal plants and the
 
 This drink is really reminiscent of Tea, which is why rumors were born about the possible kinship of Shen with this region.
 
-The found artifacts of this region can be explored [here](/Artifacts/From_Arboris).
+The findings from this region can be explored [here](/Artifacts/From_Arboris).
 
 ## Topics:
 

@@ -56,4 +56,4 @@ Almost nothing is known about this place, except that traces of Jeet were found 
 
 ---
 
-{% include nav_next.html next="/Artifacts/README" next_title="Artifacts" %}
+{% include nav_next.html next="/Artifacts/README" next_title="Important Findings" %}

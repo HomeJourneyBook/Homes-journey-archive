@@ -1,11 +1,11 @@
 ---
 title: from Igneon
-parent: Artifacts
+parent: Important Findings
 nav_order: 1
 image: /assets/images/og.png
 ---
 
-# Found artifacts from Igneon
+# Findings from Igneon
 
 You can read more about this region [here](/Worlds/Dominia/Igneon).
 
@@ -43,4 +43,4 @@ This device displays all four locations within the Igneon area: the Lava Sea, th
 
 ---
 
-{% include nav_cards.html back="/Artifacts/README" back_title="Artifacts" next="/Artifacts/From_Arboris" next_title="From Arboris" %}
+{% include nav_cards.html back="/Artifacts/README" back_title="Important Findings" next="/Artifacts/From_Arboris" next_title="From Arboris" %}

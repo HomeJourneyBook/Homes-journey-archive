@@ -50,4 +50,4 @@ Unique and important Figures here
 
 ---
 
-{% include nav_prev.html back="/Artifacts/README" back_title="Artifacts" %}
+{% include nav_prev.html back="/Artifacts/README" back_title="Important Findings" %}

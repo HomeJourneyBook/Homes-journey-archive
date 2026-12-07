@@ -5,7 +5,7 @@ A lore archive for the Home's Journey universe, built with Jekyll + Just the Doc
 🌐 [Visit the Archive](https://archive.trianglecirclesquare.org/)
 
 ## Structure
-- `Artifacts/` - records about Artifacts
+- `Artifacts/` - Important Findings: artifacts and recorded finds
 - `Concepts/` — key concepts and terms
 - `Tavern/` — records about the Tavern and Home Travelers
 - `Valley/` - sub records from Worlds, aboth the Valley

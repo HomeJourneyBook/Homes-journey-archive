@@ -67,8 +67,8 @@ If you truly intend to explore the universe of Home’s Journey together with me
 <div>
   
 <a class="card card-gap" href="/Artifacts/README">
-  <div class="card-title card-mb">Artifacts</div>
-  <div class="card-sub">Objects recovered from Worlds that no longer exist</div>
+  <div class="card-title card-mb">Important Findings</div>
+  <div class="card-sub">What Travelers found in Worlds that no longer exist</div>
 </a>
 
 </div>
