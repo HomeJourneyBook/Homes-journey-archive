@@ -16,4 +16,4 @@ In the Worlds he travels to, he does the same: he plays a few notes and waits. S
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Cope_Guardian" next_title="Cope Guardian" %}
