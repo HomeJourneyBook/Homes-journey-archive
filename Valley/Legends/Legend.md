@@ -13,7 +13,7 @@ image: /assets/images/og.png
 ## The Creation of the Great Tea Tree
 
 
-Centuries ago, before the valley became known to Travelers and merchants, five Tea Gods ruled over the warm lands hidden between the mountains. Their presence was tied to the winds, rivers, forests, and the unseen balance of the world itself.
+Long ago, before the valley became known to Travelers and merchants, five Tea Gods ruled over the warm lands hidden between the mountains. Their presence was tied to the winds, rivers, forests, and the unseen balance of the world itself.
 
 In the center of the valley, the gods gathered together and created the Great Tea Tree.
 
@@ -89,7 +89,7 @@ Not all who entered the valley sought balance.
 
 From distant castles came Lord Vampire Pao and his followers. The vampires feared the instability spreading through the lands and sought to claim the tree before another power could control it.
 
-Soon after came Chief Orc Pinn and the great orc horde from the wastelands beyond the mountains. Unlike the vampires, the orcs sought conquest openly, believing the tree would grant their clans endless strength.
+Soon after came Chief Orc Pin and the great orc horde from the wastelands beyond the mountains. Unlike the vampires, the orcs sought conquest openly, believing the tree would grant their clans endless strength.
 
 To meet this new invasion, the Green Dragon entered the war.
 
@@ -114,16 +114,16 @@ Though the dragon drove back countless enemies, the war only continued to grow.
 
 ---
 
-## Queen Ninh and the Nagas
+## Queen Yin and the Nagas
 
 
-From the hidden sanctuaries of the rivers came Queen Naga Ninh and the serpent clans.
+From the hidden sanctuaries of the rivers came Queen Naga Yin and the serpent clans.
 
 Unlike the demons and orcs, the nagas believed the Great Tea Tree should be protected and controlled by those capable of preserving balance. Yet they too sought possession of the tree.
 
 Thus the valley descended further into chaos.
 
-Queen Ninh raised barriers of water around the sacred roots while her warriors clashed against demons, orcs, and dragons alike. During these battles the valley became divided between flame, water, and shadow.
+Queen Yin raised barriers of water around the sacred roots while her warriors clashed against demons, orcs, and dragons alike. During these battles the valley became divided between flame, water, and shadow.
 
 Some ancient versions of the legend claim the rivers flowing through the valley today still follow paths created during the naga wars.
 

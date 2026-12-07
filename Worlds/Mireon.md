@@ -51,7 +51,7 @@ The air here is heavy with the smell of oil, rust, and smoke. Most of the region
 
 Many Travelers note the near-complete absence of sound, broken only by the distant hum of pipelines and the slow creaking of metal structures.
 
-![Petrulium](Oil.png)
+![Petroleum](Oil.png)
 
 ---
 

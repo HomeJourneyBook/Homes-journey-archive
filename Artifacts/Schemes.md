@@ -41,10 +41,10 @@ The fact that it worked — that a Path home could be built from nothing — mad
 
 ---
 
-## Scheme that lead to Edem
+## Scheme that led to Edem
 
 <img src="Scheme25.webp" class="img-right" alt="Statue of Reverence">
-The first Scheme that successfully established lead to Edem. Before it existed, the World appeared in records only as a name — mentioned in fragments of the Book, never confirmed. Once this Scheme proved the route, it was easier to create new Schemes to travel on this World.
+The first Scheme that successfully led to Edem. Before it existed, the World appeared in records only as a name — mentioned in fragments of the Book, never confirmed. Once this Scheme proved the route, it was easier to create new Schemes to travel on this World.
 <div class="clear"></div>
 
 ---

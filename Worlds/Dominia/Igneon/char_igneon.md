@@ -18,7 +18,7 @@ The Fire Queen of Igneon is a majestic and captivating figure, clad in a luxurio
 
 ---
 
-## Directof of the Lava Factory in Igneon
+## Director of the Lava Factory in Igneon
 
 <img src="director.png" class="img-left" alt="Director">
 Marcus Infernos, the director of the Lava Factory in Igneon, is a large and muscular man with a rugged and weathered face marked by scars from working with lava. His eyes, deep and piercing, glow with a bright orange hue, reflecting the fiery nature of his work. Marcus wears practical yet impressive clothing made from heat-resistant materials. Heavy gloves with metal inserts protect his hands, and various tools and devices for working with lava hang from his belt. His face is concealed by a mask that completely covers it, leaving only his eyes visible. The mask is made of black metal with gold and orange inlays and is adorned with horns, enhancing the Director's status and imposing presence.

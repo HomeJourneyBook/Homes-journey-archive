@@ -13,7 +13,7 @@ At the center of the Valley stands the Great Tea Tree — the oldest known relic
 
 To the right of the Village stretch the vast the Tea Fields. It is here that the Villagers cultivate and gather most of the Tea leaves used throughout the Valley.
 
-Below the Tea Fields begins the Emerald Forest — a dense region of ancient vegetation that differs noticeably from the rest of the Valley. Deep within this forest stands the Tea Rock — the burial site of the Founder of the Village. Despite numerous mentions, most information regarding the Founder himself remains unstudied to this day.
+Below the Tea Fields begins the Emerald Forest — a dense region of ancient vegetation that differs noticeably from the rest of the Valley. Deep within this forest stands the Tea Rock — the burial site of the Founder of the Village. Despite numerous mentions, most information regarding the Founder remains unstudied to this day.
 
 In the lower-left region of the Valley lies the Diamond Pond. The Villagers use it as a place for rest, fishing, and certain seasonal gatherings. Several records also describe unusual properties associated with the pond’s water, though I have not yet been able to confirm such claims reliably.
 
@@ -95,7 +95,7 @@ According to established belief, this is the burial place of the Founder of the 
 
 It is near the Tea Rock that the Villagers conduct rituals connected to memory, seasonal changes, and certain ancient ceremonies of the Valley.
 
-Particularly noteworthy is the fact that throughout all my research into the records and the Valley itself, I have failed to discover any other known burial sites. No cemeteries, no individual graves, nor any direct references to them. For this reason, the significance of the Tea Rock to the inhabitants of the Valley is likely both immense and deeply paradoxical.
+Particularly noteworthy is the fact that throughout all my research into the records and the Valley itself, I have failed to discover any other known burial sites of the Villagers. No cemeteries, no individual graves, nor any direct references to them. For this reason, the significance of the Tea Rock to the inhabitants of the Valley is likely both immense and deeply paradoxical.
 
 
 ![Tea Rock](Rock.png)

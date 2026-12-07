@@ -7,7 +7,7 @@ image: /assets/images/og.png
 # Big Vardan
 
 <img src="Big_Vardan.png" class="img-left" alt="Big Vardan">
-He was named Vardan in the Hall of Fame. The word "Big" was added by the Travelers, and he has never objected.
+He came to the Tavern as Vardan. The word "Big" was added by the Travelers, and he has never objected.
 
 Everything about him suggests a commander of something vast that no longer exists: the armor, the way he stands, the slow, audible breathing that reaches the Tavern before he does. The room falls quiet before he is through the door. Then he walks up to Shen and asks whether she has an order for him.
 

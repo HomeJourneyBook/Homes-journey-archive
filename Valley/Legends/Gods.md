@@ -16,7 +16,7 @@ Only fragments of their stories remain.
 {: .note }
 ---
 
-## Three-leged Toad
+## Three-legged Toad
 
 <img src="toad.webp" class="img-right" alt="Toad">
 It is said that her breath causes tea to ferment slowly and deepen over the years. Many fear her, yet still respect her.

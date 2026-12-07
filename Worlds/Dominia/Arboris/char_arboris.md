@@ -29,15 +29,15 @@ A key figure in the community. He is responsible for preparing healing infusions
 ## Forest Keeper
 
 <img src="keeper.png" class="img-right" alt="Forest Keeper">
-A powerful and mysterious protector of the forests, whose knowledge of nature and magic was profound and extensive. He was an integral part of the community, guarding the forests and their inhabitants, maintaining the balance of nature, and defending it from threats. The Forest Keeper was a wise advisor to the Chief Healer and the High Ceremonial Master, assisting them in difficult times and sharing his knowledge of herbs and plants. In his presence, the residents of Arboris felt safe and in harmony with nature. His sanctuary was deep within the forests, in a hidden glade surrounded by ancient trees and flowers, where he maintained the balance and harmony of the forest.
+A powerful and mysterious protector of the forests, whose knowledge of nature and magic was profound and extensive. He was an integral part of the community, guarding the forests and their inhabitants, maintaining the balance of nature, and defending it from threats. The Forest Keeper was a wise advisor to the Chief Healer and the Grand Ceremonial Master, assisting them in difficult times and sharing his knowledge of herbs and plants. In his presence, the residents of Arboris felt safe and in harmony with nature. His sanctuary was deep within the forests, in a hidden glade surrounded by ancient trees and flowers, where he maintained the balance and harmony of the forest.
 <div class="clear"></div>
 
 ---
 
-## The Apprentice to the Chief Heal
+## The Apprentice to the Chief Healer
 
-<img src="kid.png" class="img-left" alt="The Apprentice to the Chief Heal">
-He is a diligent and eager learner, dedicated to mastering the art of healing with medicinal plants. Under the Chief Healer's guidance, they study the intricate processes of creating elixirs and potions, learning to identify and harvest the right ingredients. The apprentice spends hours in the Forest Plantations, gathering knowledge and resources, and assisting in the preparation of remedies. Their role is crucial in maintaining the health and well-being of the Arboris community, and they are deeply respected for their commitment and growing expertise.
+<img src="kid.png" class="img-left" alt="The Apprentice to the Chief Healer">
+He is a diligent and eager learner, dedicated to mastering the art of healing with medicinal plants. Under the Chief Healer's guidance, he studies the intricate processes of creating elixirs and potions, learning to identify and harvest the right ingredients. The apprentice spends hours in the Forest Plantations, gathering knowledge and resources, and assisting in the preparation of remedies. His role is crucial in maintaining the health and well-being of the Arboris community, and he is deeply respected for his commitment and growing expertise.
 <div class="clear"></div>
 
 ---

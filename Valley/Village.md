@@ -65,7 +65,7 @@ Most surviving records consistently describe the Tea Home as one of the central 
 <img src="Tea_home.png" class="img-left" alt="Tea Home">
 The interior of the Tea Home is usually filled with the warm light of lanterns, the scent of freshly brewed Tea, and the constant quiet murmur of conversation. Various rooms are also occupied by countless prepared tea leaves — dried, stored, or still undergoing different stages of tea production.
 
-It is here that our main gatherings take place. Discussions concerning the tea harvest, the condition of the Fields, preparations for upcoming seasons, and other matters affecting the life of the Valley are all held within these walls. Certain translated records also suggest that more ancient rituals and ceremonies were once conducted inside the Tea House, though most such traditions appear to have been lost long ago.
+It is here that our main gatherings take place. Discussions concerning the tea harvest, the condition of the Fields, preparations for upcoming seasons, and other matters affecting the life of the Valley are all held within these walls. Certain translated records also suggest that more ancient rituals and ceremonies were once conducted inside the Tea Home, though most such traditions appear to have been lost long ago.
 
 The process of tea brewing itself receives particular and deliberate attention here. Even minor details — including the temperature and quality of water, the shape of the teaware, and the precise brewing time — are treated with noticeable seriousness. The origins of many such practices are usually explained by the Villagers simply as “the old ways,” refined by our ancestors over many years, perhaps even centuries.
 <div class="clear"></div>
@@ -74,7 +74,7 @@ The process of tea brewing itself receives particular and deliberate attention h
 
 ## The Workshop
 
-Among the three main structures of the Village, the Workshop remains perhaps the most unusual place. Unlike the House and the Tea House, whose purposes are understandable to nearly anyone, the activities carried out within the Workshop follow truly unique directions.
+Among the three main structures of the Village, the Workshop remains perhaps the most unusual place. Unlike the Home and the Tea Home, whose purposes are understandable to nearly anyone, the activities carried out within the Workshop follow truly unique directions.
 
 <img src="Workshop.png" class="img-right" alt="Workshop">
 It is here that the villagers engaged in various crafts and artistic practices work — or once worked. Within the Workshop one could encounter painters, woodcarvers, creators of tea utensils, weavers, musicians, and other masters whose occupations often extend far beyond ordinary craftsmanship.

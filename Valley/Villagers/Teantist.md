@@ -7,7 +7,7 @@ image: /assets/images/og.png
 # The Teantist
 
 <img src="Teantist.png" class="img-right" alt="Teantist">
-Well, thats me! A researcher and archivist currently residing within the Valley.
+Well, that's me! A researcher and archivist currently residing within the Valley.
 
 Most of my work is dedicated to studying Worlds, Travelers, Schemes of the Path, fragments of old records, and the nature of Essence itself.
 

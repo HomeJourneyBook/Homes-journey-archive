@@ -7,11 +7,11 @@ image: /assets/images/og.png
 # The TJ
 
 <img src="TJ.png" class="img-right" alt="TJ">
-Tj is one of the villagers associated with music and rhythmic instruments within the Valley.
+TJ is one of the villagers associated with music and rhythmic instruments within the Valley.
 
 Many of the sounds heard during village gatherings and seasonal rituals are believed to originate from melodies preserved or reconstructed by him.
 
-Some villagers claim that certain rhythms created by Tj are capable of affecting memory, focus, and emotional state.
+Some villagers claim that certain rhythms created by TJ are capable of affecting memory, focus, and emotional state.
 <div class="clear"></div>
 
 ---
