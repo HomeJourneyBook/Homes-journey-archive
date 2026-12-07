@@ -23,4 +23,4 @@ His Path is a search for the one who gave the last order, and for the chance to 
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Immortal_Traveler" next_title="Immortal Traveler" %}
