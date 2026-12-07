@@ -18,4 +18,4 @@ His Path is a search for a scar, however small.
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Dead_Traveler" next_title="Dead Traveler" %}
