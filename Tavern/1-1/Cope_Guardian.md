@@ -16,4 +16,4 @@ What he himself looks for on the Path, he does not say. When asked, he answers t
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Tuxar_Knight" next_title="Tuxar Knight" %}
