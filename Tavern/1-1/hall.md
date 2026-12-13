@@ -16,6 +16,8 @@ Until that moment, they were known only by their number.
 
 After — their name is spoken aloud in the Tavern for the first time.
 
+Their portraits hang in the Hall, each signed with a name, so that anyone can see which Unique they called into being.
+
 ---
 
 {% include nav_next.html next="/Tavern/Otstup" next_title="Apostasy" %}

@@ -16,7 +16,7 @@ For most Travelers, the Tavern remains the only place they are capable of return
 Inside the Tavern, the scent of hot tea is ever-present, accompanied by quiet conversations, the sounds of dishes, and distant music. The Tavern itself is a large and welcoming space centered around the main hall known as the Bar, overseen by Shen. It is here that Travelers most often gather to discuss newly discovered Worlds, receive their [Schemes of the Path](/Concepts/Scheme), and take part in tea ceremonies before beginning another journey.
 
 <img src="tavern.webp" class="img-right" alt="Tavern">
-Beyond the Bar, the Tavern also contains a hangar — a vast collection of cells used both as resting quarters and departure points for travel. These spaces are designed in a minimalist style and equipped with everything necessary for prolonged stays. However, access to them requires an active Scheme.
+Beyond the Bar, the Tavern also contains a hangar — its cargo entrance, where the ships from the Valley arrive with tea, new Schemes, and sealed containers. Elsewhere in the Tavern are the [Cells](/Tavern/Cells), small chambers used both as resting quarters and departure points for travel. These spaces are designed in a minimalist style and equipped with everything necessary for prolonged stays. However, access to them requires an active Scheme.
 
 From time to time, the Tavern also hosts performances by the musical group Gate Manifestation, formed by the Travelers themselves. According to visitor accounts, their music is often based on sounds, rhythms, and instruments brought from various Worlds, many of which were recovered as artifacts of [Ancient civilizations](/Concepts/civil).
 
