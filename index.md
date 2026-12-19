@@ -22,7 +22,7 @@ Many of the terms mentioned here — including the Valley, the Travelers, the Ta
 
 At present, I continue my work on translating the Book and restoring the lost records.
 
-If you truly intend to explore the universe of Home’s Journey together with me — then welcome to the Archive.
+If you truly intend to explore the universe of Journea together with me — then welcome to the Archive.
 
 ---
 
