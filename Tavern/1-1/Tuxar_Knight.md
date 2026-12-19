@@ -16,4 +16,4 @@ Of his own finds, he has kept none. He says he will keep only one: the one that 
 
 ---
 
-{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/hall" next_title="Hall of Fame" %}
+{% include nav_cards.html back="/Tavern/1-1/1-1#1-1" back_title="Unique Travelers" next="/Tavern/1-1/Legionus" next_title="Legionus" %}
